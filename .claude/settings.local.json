@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv --version)",
+      "Bash(npm --version)",
+      "WebSearch",
+      "mcp__web-reader__webReader",
+      "mcp__zread__get_repo_structure",
+      "mcp__zread__read_file",
+      "Bash(uv init *)",
+      "Bash(uv sync *)",
+      "Bash(uv run *)",
+      "Bash(npm create *)",
+      "Bash(npm install *)",
+      "Bash(npx vue-tsc *)"
+    ]
+  }
+}
